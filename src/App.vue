@@ -1,5 +1,6 @@
 <script setup>
-import Demo from "./components/Demo.vue";
+import Demo from "@/Demo.vue";
+import TabsDemo from "@/TabsDemo.vue";
 </script>
 
 <template>
@@ -21,6 +22,8 @@ import Demo from "./components/Demo.vue";
   </div>
 
   <Demo msg="Vite + Vue" />
+
+  <TabsDemo />
 </template>
 
 <style scoped>
